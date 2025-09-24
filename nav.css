@@ -1,0 +1,24 @@
+.nav {
+    list-style-type: none;
+    display: flex;
+    background-color: rgba(226, 216, 216, 0.568);
+    /* height: 60px; */
+    padding: 15px;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(46, 44, 44);
+}
+
+a:hover {
+    /* background-color: black; */
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+a:active {
+    
+}

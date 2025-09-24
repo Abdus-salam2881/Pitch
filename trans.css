@@ -1,0 +1,47 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.container {
+    height: 300px;
+}
+
+.transform {
+    width: 200px;
+    background-color: red;
+    height: 100px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.rotate {
+    /* rotate:30deg; */
+    /* transform: rotateX(360deg);
+    transform: rotateY(180deg); */
+    transform: rotateZ(180px);
+    background-color: blue;
+    height: 100px;
+    width: 200px;
+    margin: 200px 100px;
+}
+
+.scale {
+    margin: 300px 200px;
+    scale: 2,3;
+    color: white;
+    width: 200px;
+    height: 200px;
+    background-color: black;
+}
+
+.skew {
+    width: 200px;
+    height: 100px;
+    margin: 50px;
+    background-color: blue;
+    transform: skewY(20deg);
+}
